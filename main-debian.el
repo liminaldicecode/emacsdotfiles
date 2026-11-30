@@ -43,6 +43,8 @@
 (setq pixel-dead-time 0)
 (setq pixel-resolution-fine-flag t)
 (setq mouse-wheel-scroll-amount '(1))
+(setq initial-frame-alist
+      '((top . 1) (left . 1) (width . 80) (height . 55)))
 
 ;; GDScript Mode
 (require 'gdscript-mode)
